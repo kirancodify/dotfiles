@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+
+# Secrets
+zsh/.secrets
+
+# AWS credentials and caches
+aws/.aws/credentials
+aws/.aws/cli/
+aws/.aws/sso/
+aws/
+.aws/
+.zsh_history
+*.swp
+.zshrc.local
+.envrc.local
